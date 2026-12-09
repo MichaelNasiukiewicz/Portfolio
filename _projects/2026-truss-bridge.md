@@ -8,7 +8,7 @@ technologies:
   - Euler buckling
   - Unit-load method
 featured: true
-image: /assets/images/truss-fig-1-5.png
+image: /assets/images/truss-hero.png
 imagealt: Hand-drawn free body diagram of the 12 m aluminum truss with self-weight joint loads, reactions, and member forces.
 ---
 
